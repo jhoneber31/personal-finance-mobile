@@ -1,0 +1,42 @@
+export const MOCK_TRANSACTIONS = [
+  {
+    id: 1,
+    title: "Café Starbucks",
+    type: "expense",
+    amount: 18.5,
+    date: "Hoy, 2:30 PM",
+    icon: "☕",
+  },
+  {
+    id: 3,
+    title: "Suscripción a Servicio de Streaming",
+    icon: "🎬",
+    type: "expense",
+    amount: 10,
+    date: "Hoy, 10:00 AM",
+  },
+  {
+    id: 2,
+    title: "Salario",
+    type: "income",
+    amount: 1500,
+    icon: "💼",
+    date: "Ayer, 8:15 AM",
+  },
+  {
+    id: 4,
+    title: "Venta de Artículos Usados",
+    icon: "🛍️",
+    type: "income",
+    amount: 200,
+    date: "Ayer, 5:00 PM",
+  },
+  {
+    id: 5,
+    title: "Compra en Tienda de Ropa",
+    icon: "👗",
+    type: "expense",
+    amount: 75,
+    date: "Ayer, 3:00 PM",
+  },
+];

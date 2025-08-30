@@ -1,0 +1,18 @@
+version: '3'
+
+services:
+
+  app:
+    container_name: finance-app
+    image: ezic14/finance.api:0.0.2
+    ports:
+      - ${PORT}:${PORT}
+    environment:
+      DEBUG: ${DEBUG}
+      SECRET_KEY: ${SECRET_KEY}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME}
+      DB_HOST: ${DB_HOST}
+      DB_PORT: ${DB_PORT}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS}
+  
